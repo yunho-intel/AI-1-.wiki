@@ -1,4 +1,4 @@
-실습 1: Cloude 시작하기와 첫 대
+실습 1: Cloude 시작하기와 첫 대화
 <img width="923" height="628" alt="image" src="https://github.com/user-attachments/assets/a2dfb490-95f9-4bd9-8921-31f350244290" />
 <img width="896" height="562" alt="image" src="https://github.com/user-attachments/assets/148eef93-7b66-4855-84fa-219e9319570b" />
 
@@ -79,8 +79,10 @@ Cloude
 <img width="888" height="610" alt="image" src="https://github.com/user-attachments/assets/938ec695-2392-484c-b569-cf4b10a836bf" />
 
 평가
+
 ChatGPT는 간결한 구조를 가지며 핵심 메시지를 효과적으로 전달한다. 그러나 배경이나 상황 설명이 생략되어 서사적 완성도는 다소 낮다.
 반면 Cloude는 서사의 흐름이 자연스럽고 논리적 연결성이 높다는 점에서 체계성이 우수하다. 따라서 Cloude가 체계성 측면에서 우수하다.
 ChatGPT 간결하고 압축적인 표현을 사용하여 핵심 메시지를 강조하는 미니멀한 서술 방식을 보인다. 이는 상징성과 해석의 여지를 남긴다는 특징이 있다.
 Cloude는 서술과 대화를 결합한 전통적인 단편소설 형식을 따르며, 감정 묘사와 상황 설명을 통해 보다 구체적이고 직관적인 표현 방식을 사용한다. 따라서 ChatGPT는 철학적·상징적 스타일, Cloude는 서사적·감성적 스타일로 구분된다.
+
 두 응답은 각각 다른 강점을 지니고 있다. ChatGPT는 짧은 분량 안에서 핵심 메시지를 효과적으로 전달하는 압축적 표현이 강점이며,Cloude는 이야기 구조와 감정 표현이 풍부하여 전체적인 완성도가 높다.
